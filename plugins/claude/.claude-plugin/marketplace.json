@@ -1,0 +1,18 @@
+{
+  "name": "stromdesigner-musikprompt",
+  "owner": {
+    "name": "Stromdesigner"
+  },
+  "description": "Musik-Universal-Prompt-Ersteller für Claude",
+  "plugins": [
+    {
+      "name": "musik-universal-prompt-ersteller",
+      "description": "Universeller Prompt-Ersteller für Musik-KI. AI music prompt generator. Универсальный генератор промптов для создания музыки с помощью ИИ.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Stromdesigner/Musik-Universal-Prompt-Ersteller.git",
+        "path": "plugins/claude"
+      }
+    }
+  ]
+}

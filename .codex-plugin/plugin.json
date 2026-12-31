@@ -1,0 +1,26 @@
+{
+  "interface": {
+    "category": "Creativity",
+    "composerIcon": "./assets/note.svg",
+    "defaultPrompt": [
+      "Formuliere meine musikalische Idee als Prompt für eine Musik-KI.",
+      "Hilf mir, den Klang zu beschreiben, den ich mir vorstelle.",
+      "Überarbeite meinen Musikprompt und erhalte meine Vorgaben."
+    ],
+    "developerName": "Stromdesigner",
+    "displayName": "Musik-Universal-Prompt-Ersteller",
+    "logo": "./assets/note.svg",
+    "longDescription": "Beschreibe deine musikalische Idee in eigenen Worten. Das Plugin formuliert daraus einen passenden Prompt für eine Musik-KI. Du bestimmst, wie die Musik klingen soll.",
+    "shortDescription": "Von der Idee zum Musikprompt",
+    "capabilities": []
+  },
+  "name": "musik-universal-prompt-ersteller",
+  "version": "1.2.2",
+  "description": "Universeller Prompt-Ersteller für Musik-KI. AI music prompt generator. Универсальный генератор промптов для создания музыки с помощью ИИ.",
+  "author": {
+    "name": "Stromdesigner"
+  },
+  "keywords": [],
+  "skills": "./skills",
+  "license": "LicenseRef-Stromdesigner-Creator-1.0"
+}

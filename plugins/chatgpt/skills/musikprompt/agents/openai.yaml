@@ -1,0 +1,6 @@
+interface:
+  display_name: "Musik-Universal-Prompt-Ersteller"
+  short_description: "Musikalische Ideen als KI-Prompts formulieren"
+  default_prompt: "Formuliere meine musikalische Idee mit $musikprompt als Prompt für eine Musik-KI."
+policy:
+  allow_implicit_invocation: true

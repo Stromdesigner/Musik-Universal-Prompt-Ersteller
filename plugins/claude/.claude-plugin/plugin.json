@@ -1,0 +1,23 @@
+{
+  "name": "musik-universal-prompt-ersteller",
+  "displayName": "Musik-Universal-Prompt-Ersteller",
+  "version": "1.2.2",
+  "description": "Universeller Prompt-Ersteller für Musik-KI. AI music prompt generator. Универсальный генератор промптов для создания музыки с помощью ИИ.",
+  "author": {
+    "name": "Stromdesigner"
+  },
+  "homepage": "https://github.com/Stromdesigner/Musik-Universal-Prompt-Ersteller#readme",
+  "repository": "https://github.com/Stromdesigner/Musik-Universal-Prompt-Ersteller",
+  "license": "LicenseRef-Stromdesigner-Creator-1.0",
+  "keywords": [
+    "agent-skills",
+    "ai-music",
+    "generative-music",
+    "music",
+    "music-prompt",
+    "prompt-engineering",
+    "prompt-generator",
+    "musik-ki",
+    "musikprompt"
+  ]
+}
